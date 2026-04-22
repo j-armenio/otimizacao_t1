@@ -1,3 +1,10 @@
+//
+// ===== T1 Otimização =====
+//
+// João Armênio Silveira GRR20211792
+// Luan Carlos Maia Cruz GRR20203891
+//
+
 #include <stdio.h>
 #include <stdlib.h>
 
